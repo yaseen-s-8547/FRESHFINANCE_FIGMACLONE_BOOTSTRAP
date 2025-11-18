@@ -1,0 +1,84 @@
+.gx-15 {
+  --bs-gutter-x: 14rem;
+}
+.gy-15 {
+  --bs-gutter-y: 14rem;
+}
+.gx-10 {
+  --bs-gutter-x: 8rem;
+}
+.gy-10 {
+  --bs-gutter-y: 8rem;
+}
+
+body{
+    box-sizing: border-box;
+    margin: 0 0 0 0;
+    padding:0 0 0 0 ;
+    
+}
+body, html {
+  overflow-x: hidden;
+}
+.bg-image{
+    background: url("./Media/background.jpg") center/cover no-repeat;
+    width: 102%;
+    height: 100%;}
+.hero-section-with-header{
+   
+}
+.nav-text-colors{
+    color: #252B42;
+}
+.nav-con{
+    padding-left: 124px;
+    gap: 32px
+}
+.g-i-t{
+    height: 50px;
+}
+.log-and-touch{
+    padding-right: 146px;
+}
+.hero-title{
+  height: 500px; 
+  padding-left: 90px;
+}
+.main-title{
+    color: #252B42;
+}
+.btns{
+    width: 155px;
+    height: 55px;
+}
+.profile-advice{
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+}
+.card-w-h{
+    width: 390.3px;
+    height: 133.27px;
+}
+.mans{
+   
+    height: 18px;
+    width: 29px;
+    left:32px;
+    
+}
+@media(max-width: 1200px){
+    .xl-size{
+        width: 332.3px;
+    height: 133.27px;
+    }
+    .xl-size-advice{
+        
+    }
+  
+}
+@media(max-width:992px){
+  .w-large{
+    width: 291px;
+  }
+}
